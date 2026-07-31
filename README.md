@@ -1,6 +1,6 @@
-# SmartSpend Analytics
+# SmartSpend 
 
-A statistical data analysis project developed in **R** and **Quarto** as part of the **EMU430 – Statistical Computing** course at Hacettepe University.
+A data analytics project developed in **R** and **Quarto**.
 
 🌐 **Interactive Project Website**
 
@@ -10,26 +10,21 @@ A statistical data analysis project developed in **R** and **Quarto** as part of
 
 ## Project Overview
 
-SmartSpend Analytics investigates the relationship between club spending and on-field performance in the Turkish Super League using statistical analysis and data visualization techniques.
+SmartSpend investigates the relationship between club spending and on-field performance in the Turkish Super League using statistical analysis and data visualization techniques.
 
 The project focuses on identifying efficient clubs and evaluating spending patterns through exploratory data analysis and regression models.
 
 ---
 
-## My Contribution
+## Project Content
 
-This repository contains **my individual contribution** to the team project.
-
-My work includes:
+ includes:
 
 - Data preprocessing and cleaning
 - Exploratory Data Analysis (EDA)
 - Statistical modelling in R
 - Data visualization
 - Project report preparation
-
-The interactive project website is hosted on the official course GitHub Pages and can be accessed using the link above.
-
 ---
 
 ## Technologies
