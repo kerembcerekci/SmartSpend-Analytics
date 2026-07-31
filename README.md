@@ -4,7 +4,7 @@ A data analytics project developed in **R** and **Quarto**.
 
 🌐 **Interactive Project Website**
 
-➡️ **[View the Live Project Website](https://emu-hacettepe-analytics.github.io/emu430-spring2026-kerembcerekci/)**
+➡️ **[View the Live Project Website]([https://emu-hacettepe-analytics.github.io/emu430-spring2026-kerembcerekci/](https://emu-hacettepe-analytics.github.io/emu430-fall2024-team-smartspend/))**
 
 ---
 
